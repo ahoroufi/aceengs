@@ -1,0 +1,125 @@
+@import url(http://fonts.googleapis.com/css?family=Ubuntu:400,500,700);
+
+header {
+  font-family: 'Ubuntu', sans-serif;
+}
+
+body {
+  font-family: 'Ubuntu', sans-serif;
+  color: #000;
+  background-color: white;
+  margin: 0;
+  padding: 0;
+  position: relative;
+}
+
+/*  Navbar Brand */
+header .navbar-brand {
+  /* background: url(../images/logo3.png);
+  background-repeat: no-repeat;*/
+
+}
+
+.navbar-brand>img {
+  position: absolute;
+  top: 0;
+  display: block;
+  height: 60px;
+  width: 197px;
+}
+
+
+
+/*  Navigation   */
+.navbar {
+  border-radius: 0;
+  border: 0;
+}
+
+.logo {
+  height: 60px;
+  float: left;
+}
+
+header .navbar {
+  padding: 15px 0;
+  font-size: 18px;
+}
+
+header .navbar-default {
+  background-color: white;
+  border: none;
+  height: 60px;
+  margin-top: 60px;
+}
+
+header .navbar-default .navbar-nav a {
+  color: black;
+  padding: 5px 8px;
+  white-space: nowrap;
+  border-bottom: 4px solid #fff;
+  -webkit-transition: border-bottom 1s ease;
+  -moz-transition: border-bottom 1s ease;
+  -o-transition: border-bottom 1s ease;
+  transition: border-bottom 1s ease;
+}
+
+header .navbar-default .navbar-nav a:hover {
+  border-bottom: 4px solid #E5452D !important;
+  color: black;
+}
+
+header .navbar-default .navbar-nav .active a {
+  font-weight: 700;
+  color: #E5452D;
+  background: transparent;
+  border-bottom: 4px solid #E5452D;
+  text-shadow: none;
+}
+
+header .navbar-default .navbar-nav .active a:hover {
+  color: #E15D5F;
+  background: transparent;
+  text-shadow: none;
+}
+
+.headerImage {
+  height: 200px;
+}
+
+.mapTitle {
+  margin-top: 45px;
+  font-size: 60px;
+  columns: #E5452D;
+  text-align: center;
+}
+
+#map {
+  height: 500px;
+  margin-bottom: 30px;
+}
+
+.thumbnail a>img,
+.thumbnail>img {
+  width: 100% !important;
+
+}
+
+/** Main Section **/
+body>.container {
+  margin-top: 15px;
+}
+
+.size {
+  max-width: 216px;
+}
+
+/**  Footer Section  **/
+
+footer .navbar-default {
+  background-color: #d9d9d9;
+}
+
+footer {
+  background-color: #d9d9d9;
+}

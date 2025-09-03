@@ -1,0 +1,498 @@
+@import url(http://fonts.googleapis.com/css?family=Ubuntu:400,500,700);
+
+header {
+  font-family: 'Ubuntu', sans-serif;
+}
+
+body {
+  font-family: 'Ubuntu', sans-serif;
+  color: #000;
+  background-color: white;
+  margin: 0;
+  padding: 0;
+  position: relative;
+}
+
+/*  Navbar Brand */
+header .navbar-brand {
+  /* background: url(../images/logo3.png);
+  background-repeat: no-repeat;*/
+
+}
+
+.navbar-brand>img {
+  position: absolute;
+  top: 0;
+  display: block;
+  height: 60px;
+  width: 197px;
+}
+
+
+
+/*  Navigation   */
+
+.navbar {
+  border-radius: 0;
+  border: 0;
+}
+
+.logo {
+  height: 60px;
+  float: left;
+}
+
+header .navbar {
+  padding: 15px 0;
+  font-size: 18px;
+}
+
+header .navbar-default {
+  background-color: rgba(0, 0, 0, .5);
+  border: none;
+  height: 60px;
+  /*margin-top: 60px;*/
+}
+
+header .navbar-default .navbar-nav a {
+  color: white;
+  padding: 5px 8px;
+  white-space: nowrap;
+  border-bottom: 4px solid rgba(0, 0, 0, -1);
+  text-transform: uppercase;
+  -webkit-transition: border-bottom 1s ease;
+  -moz-transition: border-bottom 1s ease;
+  -o-transition: border-bottom 1s ease;
+  transition: border-bottom 1s ease;
+}
+
+#chat {
+  background: transparent;
+  padding: 3px 8px;
+  white-space: nowrap;
+  border: transparent;
+  text-transform: uppercase;
+  color: white;
+}
+
+#chat.blink {
+  color: #E5452D;
+}
+
+header .navbar-default .navbar-nav a:hover {
+  border-bottom: 4px solid #E5452D !important;
+  color: white;
+}
+
+header .navbar-default .navbar-nav .active a {
+  color: #E5452D;
+  background: transparent;
+  border-bottom: 4px solid #E5452D;
+  text-shadow: none;
+}
+
+header .navbar-default .navbar-nav .active a:hover {
+  color: #E15D5F;
+  background: transparent;
+  text-shadow: none;
+}
+
+/*Navbar toggle (mobile view of navigation) */
+
+header .navbar-toggle {
+  background-color: #E5452D;
+}
+
+header .navbar-default .navbar-toggle .icon-bar {
+  background-color: white;
+}
+
+@media only screen and (max-width: 768px) {
+  header .navbar-collapse.in {
+    background-color: rgba(0, 0, 0, .5);
+  }
+}
+
+
+/*carousel Section*/
+.carousel-inner>.item>a>img,
+.carousel-inner>.item>img,
+.img-responsive,
+.thumbnail a>img,
+.thumbnail>img {
+  width: 100% !important;
+
+}
+
+#locations .item {
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+  width: 100%;
+  height: 100%;
+}
+
+/** Carousel fade**/
+.carousel.fade {
+  opacity: 1;
+}
+
+.carousel.fade .item {
+  transition: opacity ease-out .7s;
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  width: 100%;
+  display: block;
+}
+
+.carousel.fade .item:first-child {
+  top: auto;
+  opacity: 1;
+  position: relative;
+}
+
+.carousel.fade .item.active {
+  opacity: 1;
+}
+
+/** Carousel Caption **/
+
+.carousel-caption {
+  position: absolute;
+  bottom: -162px;
+  text-align: left;
+  padding-left: 10px;
+  padding-top: 0px;
+  left: 15%;
+  width: 280px;
+  color: #fff;
+  background: rgba(0, 0, 0, .7);
+  -webkit-transition: all 1s ease-out;
+  -moz-transition: all 1s ease-out;
+  -o-transition: all 1s ease-out;
+  transition: all 1s ease-out;
+}
+
+.animatedCaption {
+  top: 500px;
+
+}
+
+/**  Main Section  **/
+
+.img-thum {
+
+  margin-bottom: 20px;
+}
+
+/**  Services Section  **/
+.service {
+  margin-bottom: 0;
+  position: relative;
+}
+
+.service .textbox,
+.service .bigtextbox {
+
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  border-radius: 5px;
+  -webkit-transition: all .5s ease-in-out;
+  -moz-transition: all .5s ease-in-out;
+  -o-transition: all .5s ease-in-out;
+  transition: all .5s ease-in-out;
+  background-color: rgba(0, 0, 0, 0.6);
+  -webkit-box-shadow: 0px 0px 15px 2px rgba(0, 0, 0, .75);
+  -o-box-shadow: 0px 0px 15px 2px rgba(0, 0, 0, .75);
+  -moz-box-shadow: 0px 0px 15px 2px rgba(0, 0, 0, .75);
+  box-shadow: 0px 0px 15px 2px rgba(0, 0, 0, .75);
+}
+
+.service:hover .textbox,
+.service:hover .bigtextbox {
+  opacity: 1;
+
+}
+
+.text {
+  opacity: 0;
+  margin-top: 25%;
+  margin-left: 45%;
+  color: #E5452D;
+  font-weight: bold;
+  -webkit-transition: all 1.5s ease-in-out;
+  -moz-transition: all 1.5s ease-in-out;
+  -o-transition: all 1.5s ease-in-out;
+  transition: all 1.5s ease-in-out;
+  cursor: pointer;
+}
+
+.bigtext {
+  opacity: 0;
+  margin-top: 16%;
+  margin-left: 45%;
+  color: #E5452D;
+  font-weight: bold;
+  -webkit-transition: all 1.5s ease-in-out;
+  -moz-transition: all 1.5s ease-in-out;
+  -o-transition: all 1.5s ease-in-out;
+  transition: all 1.5s ease-in-out;
+  cursor: pointer;
+}
+
+.service:hover .text {
+  opacity: 1;
+  /*  margin-top: 19%;*/
+  margin-left: 56%;
+}
+
+.service:hover .bigtext {
+  opacity: 1;
+  /*  margin-top: 10%;*/
+  margin-left: 56%;
+}
+
+a:link {
+  text-decoration: none;
+}
+
+article h3 {
+  text-align: center;
+}
+
+/**  Projects Section  **/
+.headerImage {
+  height: 200px;
+}
+
+.mapTitle {
+  text-transform: uppercase;
+  font-size: 40px;
+  color: #E5452D;
+  text-align: center;
+
+}
+
+.mapTitle span {
+  display: block;
+}
+
+#mapTitle1 {
+  font-size: 60px;
+  font-weight: 700;
+  color: black;
+  background: white;
+  letter-spacing: 13px;
+  margin-bottom: 10px;
+  position: relative;
+  animation: text 3s 1;
+}
+
+@keyframes text {
+  0% {
+    color: white;
+    margin-bottom: -52px;
+  }
+
+  30% {
+    letter-spacing: 30px;
+    margin-bottom: -52px;
+
+  }
+
+  85% {
+    letter-spacing: 13px;
+    margin-bottom: -52px;
+  }
+}
+
+#map {
+  height: 500px;
+  margin-bottom: 30px;
+}
+
+body>.container {
+  margin-top: 15px;
+}
+
+.imgSmSize {
+  max-width: 312px;
+}
+
+.imgLgSize {
+  width: 936px;
+}
+
+.box {
+  margin-left: 5px;
+  margin-bottom: 5px;
+  width: 312px;
+  height: 312px;
+  overflow: hidden;
+  float: left;
+  position: relative;
+  text-align: center;
+  cursor: default;
+  box-shadow: 1px 1px 2px #e6e6e6;
+  background: url("../images/loading.gif") no-repeat center center;
+}
+
+.bigBox {
+  width: 947px;
+  height: 312px;
+  overflow: hidden;
+  float: left;
+  position: relative;
+  text-align: center;
+  cursor: default;
+  box-shadow: 1px 1px 2px #e6e6e6;
+  margin-left: 5px;
+  background: url(../images/loading.gif) no-repeat center center;
+}
+
+.box>img:first-of-type,
+.bigBox>img:first-of-type {
+  opacity: 0;
+  transition: all 0.7s ease-in-out;
+}
+
+.box .mask {
+  width: 312px;
+  height: 312px;
+  position: absolute;
+  overflow: hidden;
+  top: 0;
+  left: 0;
+  background: #fff;
+  transition: all 0.5s linear;
+  opacity: 0;
+}
+
+.bigBox .bigMask {
+  width: 947px;
+  height: 312px;
+  position: absolute;
+  overflow: hidden;
+  top: 0;
+  left: 0;
+  background: #fff;
+  transition: all 0.5s linear;
+  opacity: 0;
+}
+
+.box h2,
+.bigBox h2 {
+  text-transform: uppercase;
+  text-align: center;
+  position: relative;
+  font-size: 17px;
+  padding: 10px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.3);
+  border-top: 1px solid rgba(0, 0, 0, 0.3);
+  background: transparent;
+  margin: 110px 40px 0px 40px;
+  color: #333;
+  transition: all 0.5s linear;
+  opacity: 0;
+}
+
+.box p,
+.bigBox p {
+  font-style: italic;
+  font-size: 12px;
+  position: relative;
+  color: #333;
+  padding: 10px 20px 20px;
+  text-align: center;
+  opacity: 0;
+  transition: all 0.5s linear;
+}
+
+.box a.info,
+.bigBox a.info {
+  display: inline-block;
+  text-decoration: none;
+  margin-top: 15px;
+  padding: 7px 14px;
+  background: #000;
+  color: #fff;
+  text-transform: uppercase;
+  box-shadow: 0 0 1px #000;
+  opacity: 0;
+  transition: all 0.5s linear;
+}
+
+.box:hover>img:first-of-type,
+.bigBox:hover>img:first-of-type {
+  transform: scale(10);
+  opacity: 0;
+}
+
+.box:hover .mask,
+.bigBox:hover .bigMask {
+  opacity: 1;
+}
+
+.box:hover h2,
+.box:hover p,
+.box:hover a.info,
+.bigBox:hover h2,
+.bigBox:hover p,
+.bigBox:hover a.info {
+  transform: scale(1);
+  opacity: 1;
+}
+
+/**  Team  **/
+
+.teamImg {
+  width: 312px;
+  height: 251px
+}
+
+.team-Left {
+  font-size: 15px;
+}
+
+/**  Contact  **/
+.form-control,
+.btn.btn-default {
+  border-radius: 0;
+}
+
+.upSpace,
+.btn.btn-default {
+  margin-top: 10px;
+}
+
+.btn.btn-default {}
+
+/**  Project/ Interior  **/
+/** background color for the panels  **/
+.panelColor {
+  background-color: grey !important;
+  border-color: grey !important;
+}
+
+.borderColor {
+  border-color: grey !important;
+}
+
+/**  Project/Construction/thumbnails  **/
+
+/**  Footer Section  **/
+
+footer .navbar-default {
+  background-color: #d9d9d9;
+}
+
+footer {
+  margin-top: 15px;
+  background-color: #d9d9d9;
+}
