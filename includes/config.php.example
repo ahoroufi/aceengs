@@ -1,0 +1,4 @@
+<?php
+define("BASE_URL", "");
+define("ROOT_PATH", "/");
+define("API_KEY", getenv("API_KEY")); // read from env, not hardcoded
